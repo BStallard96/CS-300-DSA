@@ -2,6 +2,10 @@
 
 This repository contains work from CS 300: Data Structures and Algorithms. The artifacts included are my Project One runtime and memory analysis and my Project Two course planner program.
 
+## Runtime Analysis
+
+[View the Runtime Analysis (PDF)](CS-300%20Runtime%20Analysis.pdf)
+
 ## What was the problem you were solving in the projects for this course?
 
 The main problem was determining how to organize and manage course information for an academic advising program. The program needed to load course data, display a complete list of courses in alphanumeric order, and allow a user to search for a specific course and view its prerequisites. In Project One, I compared vectors, hash tables, and binary search trees to determine which data structure would work best. In Project Two, I implemented the program using a binary search tree.
